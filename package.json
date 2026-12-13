@@ -1,0 +1,12 @@
+{
+  "name": "jobmate-ai",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "mobile"
+  ],
+  "scripts": {
+    "mobile": "npm --workspace=mobile run start",
+    "typecheck": "npm --workspace=mobile run typecheck"
+  }
+}
